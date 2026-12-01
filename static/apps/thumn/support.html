@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thumn · Support</title>
+<meta name="description" content="Support for Thumn, an app for memorizing the Quran.">
+<style>
+  :root {
+    --paper: #F7F3EA; --card: #FCF9F2; --ink: #1C2823; --muted: #59655F;
+    --green: #1E5A45; --gold: #7E6226; --rule: #E0D9C9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0E1513; --card: #131B18; --ink: #E2E9E4; --muted: #A8B4AD;
+      --green: #8DD0B0; --gold: #E0C27E; --rule: #2C3632;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.65 "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  header { border-bottom: 2px solid var(--gold); padding-bottom: 16px; margin-bottom: 8px; }
+  h1 { color: var(--green); font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+  .date { color: var(--muted); margin: 0; font-size: 0.95rem; }
+  nav { margin: 16px 0 0; font-size: 0.95rem; }
+  nav a { color: var(--green); }
+  section { background: var(--card); border: 1px solid var(--rule); border-radius: 18px; padding: 8px 24px 16px; margin-top: 24px; }
+  nav .here { color: var(--muted); }
+  h2 { color: var(--green); font-size: 1.2rem; margin: 20px 0 4px; }
+  p, li { margin: 6px 0; }
+  ul { padding-inline-start: 1.2em; }
+  a { color: var(--green); }
+  [lang="ar"] { font-family: "IBM Plex Sans Arabic", "Noto Naskh Arabic", system-ui, sans-serif; font-size: 1.05em; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Thumn · ثُمن</h1>
+    <p class="date">Support</p>
+    <nav><a href="#en">English</a> · <a href="#ar" lang="ar">العربية</a> · <a href="privacy-policy.html">Privacy policy</a></nav>
+  </header>
+
+  <section id="en">
+    <h2>Contact</h2>
+    <p>Questions, problems or ideas: <a href="mailto:bil.elmoussaoui@gmail.com">bil.elmoussaoui@gmail.com</a>. Arabic or English.</p>
+
+    <h2>Common questions</h2>
+    <p><b>How do I move my progress to a new phone?</b> Settings › Your data › Export a backup, then Restore a backup on the new phone.</p>
+    <p><b>A reminder came late.</b> On Android, allow exact reminders when Settings › Reminders asks for it.</p>
+    <p><b>A mistake in the text, tajwid colours or recitation checking?</b> Email it, with the surah and ayah.</p>
+  </section>
+
+  <section id="ar" lang="ar" dir="rtl">
+    <h2>التواصل</h2>
+    <p>للأسئلة أو المشكلات أو الاقتراحات: <a href="mailto:bil.elmoussaoui@gmail.com">bil.elmoussaoui@gmail.com</a>، بالعربية أو الإنجليزية.</p>
+
+    <h2>أسئلة شائعة</h2>
+    <p><b>كيف أنقل تقدّمي إلى هاتف جديد؟</b> الإعدادات › بياناتك › تصدير نسخة احتياطية، ثم استعادة نسخة احتياطية في الهاتف الجديد.</p>
+    <p><b>تأخّر تذكير.</b> في أندرويد، اسمح بالتذكير في وقته بالضبط حين تطلبه الإعدادات › التذكيرات.</p>
+    <p><b>خطأ في النص أو ألوان التجويد أو التحقق من التلاوة؟</b> راسلنا مع ذكر السورة والآية.</p>
+  </section>
+</main>
+</body>
+</html>
